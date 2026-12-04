@@ -31,7 +31,7 @@ data "aws_iam_policy_document" "github_action_assume_role" {
     condition {
       test     = "StringEquals"
       variable = "token.actions.githubusercontent.com:sub"
-      values   = ["repo:KamaLdavid/aws-gitops-platform:ref:refs/heads/main"]
+      values   = ["repo:KamaLdavid@134226943/aws-gitops-platform@1480286274:ref:refs/heads/main"]
     }
 
   }
