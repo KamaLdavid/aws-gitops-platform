@@ -68,6 +68,7 @@ data "aws_iam_policy_document" "github_action_ecr_push" {
     actions = [
       "ecr:BatchCheckLayerAvailability",
       "ecr:CompleteLayerUpload",
+      "ecr:BatchGetImage",
       "ecr:InitiateLayerUpload",
       "ecr:PutImage",
       "ecr:UploadLayerPart"
