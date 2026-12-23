@@ -63,7 +63,6 @@ jobs:
           push: true
           tags: |
             179178995205.dkr.ecr.ap-southeast-2.amazonaws.com/aws-gitops-platform-dev-ecr:${{ github.sha }}
-            179178995205.dkr.ecr.ap-southeast-2.amazonaws.com/aws-gitops-platform-dev-ecr:latest
 
       - name: Update GitOps deployment manifest
         run: |
