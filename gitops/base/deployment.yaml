@@ -18,7 +18,7 @@ spec:
       spec:
          containers:
             - name: gitops-demo
-              image: 179178995205.dkr.ecr.ap-southeast-2.amazonaws.com/aws-gitops-platform-dev-ecr:cca0ac510858fb1ddf4d3fbed9917318802388d9
+              image: 179178995205.dkr.ecr.ap-southeast-2.amazonaws.com/aws-gitops-platform-dev-ecr:ca218ba4c5b00a14c1d89f4b5a0b42bf5ee4f8e1
               ports:
                 - name: http
                   containerPort: 80
