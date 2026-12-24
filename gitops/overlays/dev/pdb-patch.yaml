@@ -1,0 +1,6 @@
+apiVersion: policy/v1
+kind: PodDisruptionBudget
+metadata:
+  name: gitops-demo-pdb 
+spec:
+   minAvailable: 1
